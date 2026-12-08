@@ -10,3 +10,6 @@
 /.git
 /bak
 /trajectories
+# Local thesis artifacts
+.DS_Store
+thesis/results/
